@@ -1,8 +1,8 @@
-# X Unlike All (2026 Edition) 🛡️
+# 𝕏 Unlike All
 
 A fully local, safe, and robust tool to unlike all your likes on X (Twitter). No external APIs, no browser extensions, no third-party services. Just your machine and Playwright.
 
-## 🚀 Features
+## Features
 - **100% Local:** Your credentials and data never leave your machine.
 - **Persistent Context:** Reuses your real Chrome profile (no login needed every time).
 - **Human-like Pacing:** Randomized delays to avoid account flags.
@@ -12,7 +12,7 @@ A fully local, safe, and robust tool to unlike all your likes on X (Twitter). No
 
 ---
 
-## 🛠️ Setup Instructions
+## Setup Instructions
 
 ### 1. Prerequisites
 - Node.js ≥ 20
@@ -38,7 +38,7 @@ cp .env.example .env
 
 ---
 
-## 🎮 How to Use
+## How to Use
 
 ### First Run (Manual Login)
 1. Set `HEADLESS=false` in `.env`.
@@ -52,7 +52,7 @@ Once you are confident, set `DRY_RUN=false` and `MAX_TOTAL_ACTIONS=5000` (or wha
 
 ---
 
-## ⚠️ Important Considerations
+## Important Considerations
 - **Rate Limits:** X has strict rate limits on unliking. If the tool detects a "Retry again" message, it will pause for 5 minutes.
 - **ToS:** Automating interactions may violate X's Terms of Service. Use this at your own risk.
 - **Staff Engineer Tip:** If you have thousands of likes, run this in small batches (e.g., 500 actions at a time).
